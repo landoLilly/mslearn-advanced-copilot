@@ -1,3 +1,59 @@
+# Getting Started
+
+## Prerequisites
+
+- Python 3.10+
+- [pip](https://pip.pypa.io/en/stable/)
+- (Optional) [Docker](https://www.docker.com/) for containerized runs
+
+## Running Locally
+
+1. **Install dependencies:**
+
+    ```sh
+    pip install -r requirements.txt
+    ```
+
+2. **Start the FastAPI server:**
+
+    ```sh
+    uvicorn main:app --reload
+    ```
+
+3. **Access the API docs:**
+
+    Open [http://localhost:8000/docs](http://localhost:8000/docs) in your browser.
+
+## Running with Docker
+
+1. **Build the Docker image:**
+
+    ```sh
+    docker build -t travel-weather-api .
+    ```
+
+2. **Run the container:**
+
+    ```sh
+    docker run -p 8000:8000 travel-weather-api
+    ```
+
+3. **Access the API docs:**
+
+    Open [http://localhost:8000/docs](http://localhost:8000/docs) in your browser.
+
+## Running Tests
+
+To run the test suite:
+
+```sh
+pytest
+```
+
+---
+
+For more details, see the [FastAPI documentation](https://fastapi.tiangolo.com/).
+
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
 
 # Apply advanced GitHub Copilot techniques
